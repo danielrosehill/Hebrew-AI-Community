@@ -12,6 +12,14 @@ People and organisations improving support for modern Hebrew across AI tasks, in
 
 Companies whose product or published work is specifically Hebrew-language AI, not companies that only serve Hebrew among many languages.
 
+### AI Buddy
+
+Hebrew guide to checking OCR on scanned forms, including mixed Hebrew and English text, item codes and table rows.
+
+[![Guide](https://img.shields.io/badge/Guide-555555?style=flat&logo=googlechrome)](https://aibuddy.co.il/blog/ai-agent-scanned-hebrew-documents-ocr)
+
+---
+
 ### PolyLM
 
 Hebrew-native AI assistant / LLM product.
